@@ -1,4 +1,4 @@
-const CACHE_NAME = 'steady-steps-cache-v1';
+const CACHE_NAME = 'steady-steps-cache-v3';
 const ASSETS = [
   './',
   './index.html',
